@@ -6,6 +6,7 @@ import { SearchShortcut } from "@/components/layout/search-shortcut";
 import { SkipLink } from "@/components/layout/skip-link";
 import { Providers } from "./providers";
 import { site } from "@/lib/site";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const display = Big_Shoulders({
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <SiteFooter />
           </Providers>
         </div>
+        <Analytics />
       </body>
     </html>
   );
